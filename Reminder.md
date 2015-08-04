@@ -12,3 +12,9 @@ A major update has been done for the v0.17.0, so to be working with the versions
 	* `jspm init`
 	* `jspm install`
 	* note : I restarted with a blank config (it became much thiner)
+
+####jspm bundle-sfx
+
+To build only the js part with the jspm cli (only kept for future reference)*
+
+`jspm bundle-sfx app/bootstrap ./.tmp/scripts/app.bootstrap.build.js`
