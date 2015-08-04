@@ -41,3 +41,9 @@ I will make a first version **without any angular code**, only a simple project 
 Once this done, I'll get to the next level : add angular. This will be the versions **v1.x**
 
 See the [Releases section](https://github.com/topheman/angular-es6-jspm/releases) for more informations.
+
+-----------
+
+###Footnotes
+
+1. There are decorators in Angular 2, but since they changed a lot of concepts, it might be misleading for a team-members (more over, I've seen multiple people implementing them, not one uses them the same way). I may change of advice in time ...
