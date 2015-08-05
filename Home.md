@@ -1,5 +1,7 @@
 #Presentation
 
+[For instructions or shorter introduction, follow this link ...](https://github.com/topheman/angular-es6-jspm#angular-es6-jspm)
+
 ##Introduction
 
 For the last two years, we've been hearing a lot about **ES6**. For the last few months, more and more people have started to embrace it, with the help of tools like [Babel](https://babeljs.io/).
