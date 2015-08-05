@@ -1,6 +1,6 @@
 #Presentation
 
-[For instructions or shorter introduction, follow this link ...](https://github.com/topheman/angular-es6-jspm#angular-es6-jspm)
+[For instructions or shorter introduction, follow this link ...](https://github.com/topheman/vanilla-es6-jspm#vanilla-es6-jspm)
 
 ##Introduction
 
@@ -42,7 +42,7 @@ I will make a first version **without any angular code**, only a simple project 
 
 Once this done, I'll get to the next level : add angular. This will be the versions **v1.x**
 
-See the [Releases section](https://github.com/topheman/angular-es6-jspm/releases) for more informations.
+See the [Releases section](https://github.com/topheman/vanilla-es6-jspm/releases) for more informations.
 
 -----------
 
