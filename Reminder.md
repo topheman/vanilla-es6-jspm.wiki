@@ -2,7 +2,9 @@
 
 This part is only to keep track of some infos that may not be relevant anymore since jspm evolves fast, but might help me or other people in the long run.
 
-####About jspm
+##jspm
+
+###About jspm
 
 A major update has been done for the v0.17.0, so to be working with the versions to be, I've upgraded jspm :
 
@@ -13,8 +15,26 @@ A major update has been done for the v0.17.0, so to be working with the versions
 	* `jspm install`
 	* note : I restarted with a blank config (it became much thiner)
 
-####jspm bundle-sfx
+###jspm bundle-sfx
 
 To build only the js part with the jspm cli (only kept for future reference)*
 
 `jspm bundle-sfx app/bootstrap ./.tmp/scripts/app.bootstrap.build.js`
+
+###jspm dependencies
+
+####clean-css
+
+You may have noticed the `npm:clean-css` in the jspm dependencies. If you do something like the following, to import a css from a module:
+
+```
+import stylesheet from './Spinner.css!';
+```
+
+At build time, you'll get the following error:
+
+```
+Error: Error: Install Clean CSS via `jspm install npm:clean-css` for CSS build support. Set System.buildCSS = false to skip CSS builds.
+```
+
+Unless you `jspm install npm:clean-css --save`
