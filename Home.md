@@ -45,7 +45,6 @@ The endgoal is to have the same as above, Angular 1.x oriented : an **Angular/es
 
 * ngInject
 * use ES7 decorators ? (not so sure about that) [¹](#footnotes)
-See the [Releases section](https://github.com/topheman/vanilla-es6-jspm/releases) for more informations.
 
 This will be a separate project, based on this one.
 
