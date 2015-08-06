@@ -1,1 +1,0 @@
-[Back to Home](https://github.com/topheman/vanilla-es6-jspm)
