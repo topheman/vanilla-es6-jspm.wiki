@@ -13,6 +13,10 @@ GitHub rate limit reached. To increase the limit use GitHub authentication.
 
 I made a step by step gist to help you resolve this : [Travis setup of Github token for jspm](https://gist.github.com/topheman/25241e48a1b4f91ec6d4)
 
+##jspm
+
+You might find your answers under the [jspm section of the Reminder page](https://github.com/topheman/vanilla-es6-jspm/wiki/Reminder#jspm)
+
 ##Miscellaneous
 
 ###Project name
