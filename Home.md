@@ -2,6 +2,8 @@
 
 [For instructions or shorter introduction, follow this link ...](https://github.com/topheman/vanilla-es6-jspm#vanilla-es6-jspm)
 
+[Link to trello board](https://trello.com/b/JHdKAqx7/vanilla-es6-jspm)
+
 ##Introduction
 
 For the last two years, we've been hearing a lot about **ES6**. For the last few months, more and more people have started to embrace it, with the help of tools like [Babel](https://babeljs.io/).
