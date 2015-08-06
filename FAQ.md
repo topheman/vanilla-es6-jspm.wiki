@@ -1,5 +1,18 @@
 #FAQ
 
+##Setup
+
+###Travis CI setup
+
+Your build is failing on Travis CI ? If you have the following error :
+
+```
+GitHub rate limit reached. To increase the limit use GitHub authentication.
+     Run jspm endpoint config github to set this up.
+```
+
+I made a step by step gist to help you resolve this : [Travis setup of Github token for jspm](https://gist.github.com/topheman/25241e48a1b4f91ec6d4)
+
 ##Miscellaneous
 
 ###Project name
