@@ -46,12 +46,6 @@ This is what this project [topheman/vanilla-es6-jspm](https://github.com/tophema
 The endgoal is to have the same as above, Angular 1.x oriented : an **Angular/es6/jspm project boilerplate**, with the features listed above, customized for Angular, with some code base written in Angular, ES6 style with maybe the following features :
 
 * ngInject
-* use ES7 decorators ? (not so sure about that) [¹](#footnotes)
+* use ES7 decorators ? (not so sure about that) [¹](#wiki-footer)
 
 This will be a separate project, based on this one.
-
------------
-
-###Footnotes
-
-1. There are decorators in Angular 2, but since they changed a lot of concepts, it might be misleading for a team-members (more over, I've seen multiple people implementing them, not one uses them the same way). I may change of advice in time ...
