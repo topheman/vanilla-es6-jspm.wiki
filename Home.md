@@ -41,6 +41,8 @@ The first step is to have a fully functionnal workflow for a **JavaScript based,
 
 This is what this project [topheman/vanilla-es6-jspm](https://github.com/topheman/vanilla-es6-jspm) is about.
 
+Follow the [trello board](https://trello.com/b/JHdKAqx7/vanilla-es6-jspm) for a more precise roadmap.
+
 ###Endgoal
 
 The endgoal is to have the same as above, Angular 1.x oriented : an **Angular/es6/jspm project boilerplate**, with the features listed above, customized for Angular, with some code base written in Angular, ES6 style with maybe the following features :
