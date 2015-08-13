@@ -15,7 +15,22 @@ I made a step by step gist to help you resolve this : [Travis setup of Github to
 
 ##jspm
 
-You might find your answers under the [jspm section of the Reminder page](https://github.com/topheman/vanilla-es6-jspm/wiki/Reminder#jspm)
+###What is jspm ?
+
+[jspm](http://jspm.io/) is many things :
+
+* [The SystemJS module loader](https://github.com/systemjs/systemjs) (built on top of [ES6 Module Loader Polyfill](https://github.com/ModuleLoader/es6-module-loader) - which implements dynamic module loading, following the ES6 spec)
+* [The SystemJS Build Tool ](https://github.com/systemjs/builder)
+* [The jspm CLI](https://github.com/jspm/jspm-cli) The package manager which couples the whole together
+* Many other things such as the registry, the plugins ...
+
+All you'll need to do is install the cli : `npm install -g jspm@beta`
+
+You'll learn to install depencencies like this : `jspm install jquery`
+
+For more infos, see [the jspm getting started](https://github.com/jspm/jspm-cli/wiki/Getting-Started).
+
+If you have other jspm related question, you might find your answers under the [jspm section of the Reminder page](https://github.com/topheman/vanilla-es6-jspm/wiki/Reminder#jspm)
 
 ##Miscellaneous
 
