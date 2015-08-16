@@ -32,6 +32,16 @@ For more infos, see [the jspm getting started](https://github.com/jspm/jspm-cli/
 
 If you have other jspm related question, you might find your answers under the [jspm section of the Reminder page](https://github.com/topheman/vanilla-es6-jspm/wiki/Reminder#jspm)
 
+##karma
+
+###Why can't I see my console.logs on the terminal output ?
+
+`console.*()` statements are polluting the report in the terminal, so I removed them from karma when you launch it with `npm test`.
+
+You can have them launching `npm run test-unit`
+
+This is done by modifying karma's configuration on the fly, the `client.captureConsole` attribute - see [#8171d9f](https://github.com/topheman/vanilla-es6-jspm/commit/8171d9f872a733c4d8e24e634bd57807d2c2e999) for implementation.
+
 ##Miscellaneous
 
 ###Project name
