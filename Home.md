@@ -1,10 +1,6 @@
-#Presentation
-
 [For instructions or shorter introduction, follow this link ...](https://github.com/topheman/vanilla-es6-jspm#vanilla-es6-jspm)
 
-[Link to trello board](https://trello.com/b/JHdKAqx7/vanilla-es6-jspm)
-
-##Introduction
+[Link to public trello board](https://trello.com/c/tCihMVXM/46-introduction)
 
 For the last two years, we've been hearing a lot about **ES6**. For the last few months, more and more people have started to embrace it, with the help of tools like [Babel](https://babeljs.io/).
 
@@ -25,9 +21,9 @@ It's recommended in [aurelia.io](http://aurelia.io/).
 
 **TL;DR** : I'm gonna make my own **angular/ES6/jspm stack**, starting with **vanillaJS**
 
-##Roadmap
+##Long term Roadmap
 
-###Step 1
+###First step
 
 The first step is to have a fully functionnal workflow for a **JavaScript based, framework agnostic and production ready app, using ES6+ and jspm**, with the following features :
 
@@ -41,7 +37,7 @@ The first step is to have a fully functionnal workflow for a **JavaScript based,
 
 This is what this project [topheman/vanilla-es6-jspm](https://github.com/topheman/vanilla-es6-jspm) is about.
 
-Follow the [trello board](https://trello.com/b/JHdKAqx7/vanilla-es6-jspm) for a more precise roadmap.
+Follow the [public trello board](https://trello.com/c/tCihMVXM/46-introduction) for a more precise roadmap.
 
 ###Endgoal
 
