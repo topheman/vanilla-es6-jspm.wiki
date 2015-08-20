@@ -24,7 +24,7 @@ I made a step by step gist to help you resolve this : [Travis setup of Github to
 * [The jspm CLI](https://github.com/jspm/jspm-cli) The package manager which couples the whole together
 * Many other things such as the registry, the plugins ...
 
-All you'll need to do is install the cli : `npm install -g jspm@beta`
+All you'll need to do is install the cli : `npm install -g jspm`
 
 You'll learn to install depencencies like this : `jspm install jquery`
 
