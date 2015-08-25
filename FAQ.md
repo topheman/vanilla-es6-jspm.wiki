@@ -42,6 +42,18 @@ You can have them launching `npm run test-unit`
 
 This is done by modifying karma's configuration on the fly, the `client.captureConsole` attribute - see [#8171d9f](https://github.com/topheman/vanilla-es6-jspm/commit/8171d9f872a733c4d8e24e634bd57807d2c2e999) for implementation.
 
+##protractor
+
+###Why choose protractor for e2e testing since it's angular specific ?
+
+As I explain in the [long term roadmap](https://github.com/topheman/vanilla-es6-jspm/wiki#long-term-roadmap), my endgoal is to make an angular/es6/jspm stack, so I decided to use protractor since it works very well with angular for e2e testing.
+
+This is the only "angular-specific" tool you'll find in that project.
+
+But since protractor is basically a wrapper around [WebDriverJs](https://github.com/SeleniumHQ/selenium/wiki/WebDriverJs), you can also use it **to test non-angular sites**, simply by disabling the `browser.ignoreSynchronization` flag in the config.
+
+So, I added [utilities](https://github.com/topheman/vanilla-es6-jspm/blob/master/test/e2e/utils.js) to e2e test both angular and non-angular websites.
+
 ##Miscellaneous
 
 ###Project name
