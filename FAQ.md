@@ -1,5 +1,28 @@
 #FAQ
 
+##gulp
+
+Something about the gulp tasks and the gulp workflow vs npm tasks running directly some scripts (anything that doesn't need gulp ...)
+
+###Why use gulp over other task runners ?
+
+I've used a lot **Grunt**, this was an opportunity to learn **gulp**. I started the gulp tasks from scratch to understand all the workflow, but I only used gulp when it was necessary (for `protractor` or `karma`, for example, I use the specific cli launched with an npm task).
+
+###flags
+
+Some gulp tasks I developed can take flags to override default properties like :
+
+* `gulp serve` - [see README](https://github.com/topheman/vanilla-es6-jspm#launch)
+* `gulp build` - [see README](https://github.com/topheman/vanilla-es6-jspm#build)
+
+The `--env` flag accepts `dev`, `dist` and `test`.
+
+* It's by default set to `dev`
+* If an environment variable `ENV` exists, this one will be taken in account
+* If you pass an `--env` flag, it will be reflected in `process.env.ENV`
+
+**Note**: If you have an environment variable `ENV`, your gulp task will always be executed in that mode. To overload that, pass the flag `--env`.
+
 ##Setup
 
 ###Travis CI setup
