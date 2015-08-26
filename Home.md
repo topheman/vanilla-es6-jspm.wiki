@@ -32,6 +32,7 @@ The first step is to have a fully functionnal workflow for a **JavaScript based,
 * ES6+ debugging (sourcemaps)
 * Production build
 * Unit Tests
+* e2e Tests
 * jshint
 * ...
 
