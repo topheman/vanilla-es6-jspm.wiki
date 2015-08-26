@@ -36,6 +36,12 @@ GitHub rate limit reached. To increase the limit use GitHub authentication.
 
 I made a step by step gist to help you resolve this : [Travis setup of Github token for jspm](https://gist.github.com/topheman/25241e48a1b4f91ec6d4)
 
+###Travis CI setup SauceLabs
+
+You'll find most of the infos you're looking for in [this post](http://dev.topheman.com/setup-travis-ci-saucelabs-for-protractor).
+
+If you're looking for the way I implemented SauceLabs on this project, check this commit: https://github.com/topheman/vanilla-es6-jspm/commit/7898239ea252b9163e3e02b77aef2d6e13c0fa5a
+
 ##jspm
 
 ###What is jspm ?
