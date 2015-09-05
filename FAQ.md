@@ -81,7 +81,15 @@ This is the only "angular-specific" tool you'll find in that project.
 
 But since protractor is basically a wrapper around [WebDriverJs](https://github.com/SeleniumHQ/selenium/wiki/WebDriverJs), you can also use it **to test non-angular sites**, simply by disabling the `browser.ignoreSynchronization` flag in the config.
 
-So, I added [utilities](https://github.com/topheman/vanilla-es6-jspm/blob/master/test/e2e/utils.js) to e2e test both angular and non-angular websites.
+You can manage this flag by specifying in the `config` part of the `package.json` file whether you're using angular or not (for the moment it's `false` by default) - example;
+
+```json
+"config": {
+  "isAngular": false
+}
+```
+
+*Note: I added [utilities](https://github.com/topheman/vanilla-es6-jspm/blob/master/test/e2e/utils.js) in case you want to test a site in both angular and non-angular.*
 
 ##Miscellaneous
 
