@@ -23,6 +23,12 @@ The `--env` flag accepts `dev`, `dist` and `test`.
 
 **Note**: If you have an environment variable `ENV`, your gulp task will always be executed in that mode. To overload that, pass the flag `--env`.
 
+###port
+
+As explained in the [README](https://github.com/topheman/vanilla-es6-jspm#launch), with the flag `--port`, you can override the port for `gulp serve`.
+
+The default port number is configured in the `config` section of the `package.json` file. You can change it without breaking anything (even e2e tests will use it and point to the port you specified - no hardcoded port number).
+
 ##Setup
 
 ###Travis CI setup
