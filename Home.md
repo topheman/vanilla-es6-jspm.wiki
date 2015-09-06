@@ -1,4 +1,4 @@
-[For instructions or shorter introduction, follow this link ...](https://github.com/topheman/vanilla-es6-jspm#vanilla-es6-jspm)
+**[For instructions or shorter introduction, follow this link ...](https://github.com/topheman/vanilla-es6-jspm#vanilla-es6-jspm)**
 
 [Link to public trello board](https://trello.com/c/tCihMVXM/46-introduction)
 
