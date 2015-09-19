@@ -1,5 +1,11 @@
 #FAQ
 
+##installation
+
+###Dependencies
+
+All the dependencies are installed locally, not to mess with your global version, so the `npm install` can take a moment. If you feel like the `node_modules` folder is too fat, you can extract the modules usually installed globally (like `karma`, `protractor`, `phantomjs` ...). Just update the deps (and the npm tasks) in the `package.json`.
+
 ##gulp
 
 Something about the gulp tasks and the gulp workflow vs npm tasks running directly some scripts (anything that doesn't need gulp ...)
