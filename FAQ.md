@@ -103,6 +103,22 @@ You can manage this flag by specifying in the `config` part of the `package.json
 
 *Note: I added [utilities](https://github.com/topheman/vanilla-es6-jspm/blob/master/test/e2e/utils.js) in case you want to test a site in both angular and non-angular.*
 
+##Continuous Integration
+
+###Why don't e2e tests run on pull requests ?
+
+As you can see on the [.travis.yml](https://github.com/topheman/vanilla-es6-jspm/blob/master/.travis.yml) file, some encrypted tokens are specified at the top. Some of those are the credentials for [SauceLabs](https://saucelabs.com), the platform that runs the end to end tests from Travis (read [this blog post about Travis & SauceLabs](http://dev.topheman.com/setup-travis-ci-saucelabs-for-protractor/)).
+
+For security reasons, the secure tokens aren't exported as environment variables [when the pull-requests comes from external forks](http://docs.travis-ci.com/user/pull-requests/#Security-Restrictions-when-testing-Pull-Requests).
+
+I had two solutions:
+
+Do like the [Angular](https://github.com/angular/angular.js/blob/master/.travis.yml), [Ember](https://github.com/emberjs/ember.js/blob/master/.travis.yml) or other frameworks: they leave the username/accesskey in clear, so that e2e test could be run even on pull-requests - but your credentials stays out in the open (even if you can disable then at any time).
+
+Or disable end to end tests on pull requests.
+
+I decided to disable them, because this project is a boilerplate, not a framework. It's suppose to give you good basis to start with (keeping your API keys private is one of this good practice). Maybe if I get tons of pull-requests, I'll change that, but for the moment ...
+
 ##Miscellaneous
 
 ###Project name
