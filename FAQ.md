@@ -113,7 +113,7 @@ For security reasons, the secure tokens aren't exported as environment variables
 
 I had two solutions:
 
-Do like the [Angular](https://github.com/angular/angular.js/blob/master/.travis.yml), [Ember](https://github.com/emberjs/ember.js/blob/master/.travis.yml) or other frameworks: they leave the username/accesskey in clear, so that e2e test could be run even on pull-requests - but your credentials stays out in the open (even if you can disable then at any time).
+Do like [Angular](https://github.com/angular/angular.js/blob/master/.travis.yml), [Ember](https://github.com/emberjs/ember.js/blob/master/.travis.yml) or other frameworks: they leave the username/accesskey in clear, so that e2e tests could be run even on pull-requests - but your credentials stays out in the open (even if you can disable then at any time).
 
 Or disable end to end tests on pull requests.
 
