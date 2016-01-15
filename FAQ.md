@@ -54,6 +54,8 @@ You'll find most of the infos you're looking for in [this post](http://dev.tophe
 
 If you're looking for the way I implemented SauceLabs on this project, check this commit: [#7898239](https://github.com/topheman/vanilla-es6-jspm/commit/7898239ea252b9163e3e02b77aef2d6e13c0fa5a)
 
+*Note:* The e2e tests won't pass on node v12 ... I won't investigate anymore since jspm users are most likely to be at least on node v4.
+
 ##jspm
 
 ###What is jspm ?
